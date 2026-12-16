@@ -1,0 +1,31 @@
+algorithme: compter_phrase
+variable: caractere ,longueur,voyelle,
+mots:entier
+debut
+longueur :0
+mots :1
+voyelle :0
+ecrire ("entrez une phrase terminée par un point")
+lire (caractere)
+
+Tant que (caractere <>  '.') Faire
+    longueur <- longueur +1
+    Si (caractere= ' ') Alors
+        mots <- mots+1
+        
+    Finsi
+
+Si (caractere ='a' ou 'o' ou 'i' ou 'e' ou 'u' ou 'y') Alors
+    voyelle <- voyelle +1
+    
+Finsi
+
+    lire(caractere)
+Fin Tant que 
+longueur<- longueur +1
+
+ecrire ("longueur:",longueur)
+ecrire("nombre de mots:",mots)
+ecrire("nombre de voyelle:",voyelle)
+
+fin
